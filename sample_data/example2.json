@@ -1,0 +1,50 @@
+{
+  "url": "https://www.seriouseats.com/recipes/2023/01/spaghetti-carbonara.html",
+  "title": "Classic Spaghetti Carbonara",
+  "cuisine": "Italian",
+  "prep_time": "10 mins",
+  "cook_time": "15 mins",
+  "total_time": "25 mins",
+  "servings": 4,
+  "difficulty": "medium",
+  "ingredients": [
+    {"quantity": "1", "unit": "lb", "item": "spaghetti"},
+    {"quantity": "4", "unit": "oz", "item": "pancetta"},
+    {"quantity": "2", "unit": "cloves", "item": "garlic"},
+    {"quantity": "4", "unit": "large", "item": "eggs"},
+    {"quantity": "1", "unit": "cup", "item": "parmesan cheese"},
+    {"quantity": "1/2", "unit": "tsp", "item": "black pepper"}
+  ],
+  "instructions": [
+    "Bring a large pot of salted water to boil and cook spaghetti according to package directions.",
+    "While pasta cooks, cook pancetta in a large skillet over medium heat until crispy.",
+    "Add minced garlic to the pancetta and cook for 1 minute.",
+    "In a bowl, whisk together eggs, parmesan, and black pepper.",
+    "Reserve 1 cup pasta water, then drain spaghetti.",
+    "Add hot spaghetti to the skillet with pancetta.",
+    "Remove from heat and quickly stir in egg mixture, adding pasta water as needed to create a creamy sauce.",
+    "Serve immediately with extra parmesan."
+  ],
+  "nutrition_estimate": {
+    "calories": 650,
+    "protein": "28g",
+    "carbs": "60g",
+    "fat": "30g"
+  },
+  "substitutions": [
+    "Replace pancetta with bacon for a smokier flavor.",
+    "Use pecorino romano instead of parmesan for authentic Italian taste.",
+    "Substitute whole wheat spaghetti for a healthier option."
+  ],
+  "shopping_list": {
+    "pantry": ["spaghetti", "black pepper"],
+    "dairy": ["parmesan cheese", "eggs"],
+    "meat": ["pancetta"],
+    "produce": ["garlic"]
+  },
+  "related_recipes": [
+    "Creamy Fettuccine Alfredo",
+    "Pesto Pasta",
+    "Bolognese Sauce"
+  ]
+}
